@@ -1,0 +1,218 @@
+[
+ {
+  "no": 0,
+  "name": "拼贴总览",
+  "img": "assets/payti/cover.png",
+  "tRNS": false,
+  "palette": 0,
+  "bytes": 473527
+ },
+ {
+  "no": 1,
+  "name": "大魅魔",
+  "img": "assets/payti/p01.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 160500
+ },
+ {
+  "no": 2,
+  "name": "社交淡人",
+  "img": "assets/payti/p02.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 152099
+ },
+ {
+  "no": 3,
+  "name": "毛边人",
+  "img": "assets/payti/p03.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 257864
+ },
+ {
+  "no": 4,
+  "name": "自费牛马",
+  "img": "assets/payti/p04.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 202387
+ },
+ {
+  "no": 5,
+  "name": "橘长",
+  "img": "assets/payti/p05.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 122056
+ },
+ {
+  "no": 6,
+  "name": "念念兽",
+  "img": "assets/payti/p06.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 181530
+ },
+ {
+  "no": 7,
+  "name": "人间串子",
+  "img": "assets/payti/p07.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 102897
+ },
+ {
+  "no": 8,
+  "name": "拼好人",
+  "img": "assets/payti/p08.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 117174
+ },
+ {
+  "no": 9,
+  "name": "金主本体",
+  "img": "assets/payti/p09.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 153825
+ },
+ {
+  "no": 10,
+  "name": "人机",
+  "img": "assets/payti/p10.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 151981
+ },
+ {
+  "no": 11,
+  "name": "正经奇葩",
+  "img": "assets/payti/p11.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 150862
+ },
+ {
+  "no": 12,
+  "name": "雅痞人士",
+  "img": "assets/payti/p12.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 150075
+ },
+ {
+  "no": 13,
+  "name": "职场读博者",
+  "img": "assets/payti/p13.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 158967
+ },
+ {
+  "no": 14,
+  "name": "老己金主",
+  "img": "assets/payti/p14.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 128271
+ },
+ {
+  "no": 15,
+  "name": "蜜糖妖",
+  "img": "assets/payti/p15.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 138337
+ },
+ {
+  "no": 16,
+  "name": "行走的ATM",
+  "img": "assets/payti/p16.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 172497
+ },
+ {
+  "no": 17,
+  "name": "妈系人格",
+  "img": "assets/payti/p17.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 158347
+ },
+ {
+  "no": 18,
+  "name": "AI 技工",
+  "img": "assets/payti/p18.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 128596
+ },
+ {
+  "no": 19,
+  "name": "讲究精",
+  "img": "assets/payti/p19.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 169545
+ },
+ {
+  "no": 20,
+  "name": "滴水穿石者",
+  "img": "assets/payti/p20.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 230228
+ },
+ {
+  "no": 21,
+  "name": "心软的神",
+  "img": "assets/payti/p21.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 135293
+ },
+ {
+  "no": 22,
+  "name": "走地鸡",
+  "img": "assets/payti/p22.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 133924
+ },
+ {
+  "no": 23,
+  "name": "大器快成者",
+  "img": "assets/payti/p23.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 135343
+ },
+ {
+  "no": 24,
+  "name": "败家顽童",
+  "img": "assets/payti/p24.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 115169
+ },
+ {
+  "no": 25,
+  "name": "猪八戒",
+  "img": "assets/payti/p25.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 141855
+ },
+ {
+  "no": 26,
+  "name": "登顶派",
+  "img": "assets/payti/p26.png",
+  "tRNS": true,
+  "palette": 256,
+  "bytes": 134026
+ }
+]

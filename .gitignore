@@ -1,0 +1,22 @@
+Thumbs.db
+.DS_Store
+*.swp
+*~
+.env
+.env.*
+*.pem
+*.key
+*.log
+logs/
+tmp/
+temp/
+.cache/
+build/
+target/
+out/
+.idea/
+.vscode/
+
+# 本项目 dist/ 与 docs/ 是发布成品，一并入库
+!dist/
+!docs/
